@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-12-03]
+- **Pixel 9 Pro XL (Komodo)**: `Komodo_beta_DP11.261109.008.zip`
+  - SHA256: `8b61eb62ef6134a62e8d0e0be9c00ddb756a1124161c6caabe7b0bd825cc4eb7`
+  - Build: `generic_system_google-user 17 DP11.261109.008 17035420 release-keys`
+
 ## [2026-11-13]
 - **Pixel 9 Pro XL (Komodo)**: `Komodo_beta_DP11.261030.003.zip`
   - SHA256: `1e0ff8add69c45736bf921f9c271774dbf4f7f8eee6ee06be3e6dc7a8f9a26e6`
